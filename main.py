@@ -1,0 +1,1 @@
+print("InfoFetch for information gatthering")
